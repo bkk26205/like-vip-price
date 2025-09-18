@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karan VIP Likes - Premium Free Fire Services</title>
+  <meta name="description" content="Buy VIP Free Fire likes — quick delivery, secure payment, instant Telegram support.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --bg-dark: #0A0A0A;
+      --bg-card: #141414;
+      --bg-accent: #1A1A1A;
+      --gold-light: #FFD700;
+      --gold-dark: #D4AF37;
+      --vip-purple: #8A2BE2;
+      --text-primary: #FFFFFF;
+      --text-secondary: #CCCCCC;
+      --text-muted: #888888;
+      --success: #00CC66;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      --glow: 0 0 15px rgba(255, 215, 0, 0.4);
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+    
+    body {
+      background: linear-gradient(135deg, var(--bg-dark) 0%, #1a1a1a 100%);
+      color: var(--text-primary);
+      min-height: 100vh;
+      line-height: 1.6;
+      padding: 0;
+      margin: 0;
+      background-attachment: fixed;
+      position: relative;
+    }
+    
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgdmlld0JveD0iMCAwIDYwIDYwIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMxRDFEMUQiIHN0cm9rZS13aWR0aD0iMC41Ij48cGF0aCBkPSJNMCwwIEw2MCw2ME02MCwwIEwwLDYwIi8+PC9nPjwvc3ZnPg==');
+      z-index: -1;
+      opacity: 0.1;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    /* Header Styles */
+    header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 25px 0;
+      position: relative;
+    }
+    
+    .logo {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #000;
+      font-weight: 900;
+      font-size: 24px;
+      box-shadow: var(--glow);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .logo::after {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(to bottom right, rgba(255,255,255,0.2), rgba(255,255,255,0));
+      transform: rotate(30deg);
+    }
+    
+    .header-content h1 {
+      font-size: 32px;
+      font-weight: 800;
+      background: linear-gradient(to right, var(--gold-light), var(--gold-dark));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 5px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    .header-content p {
+      color: var(--text-secondary);
+      font-size: 16px;
+      max-width: 600px;
+    }
+    
+    .badge {
+      position: absolute;
+      top: 10px;
+      right: 0;
+      background: linear-gradient(135deg, var(--vip-purple), #6A0DAD);
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(138, 43, 226, 0.4);
+    }
+    
+    /* Main Layout */
+    .main {
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 30px;
+      margin: 30px 0;
+    }
+    
+    @media (max-width: 900px) {
+      .main {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    /* Plan Cards */
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    
+    .plan {
+      background: linear-gradient(to bottom, var(--bg-card), var(--bg-accent));
+      border-radius: var(--radius);
+      padding: 25px;
+      box-shadow: var(--shadow);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .plan:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    }
+    
+    .plan.vip {
+      border-top: 4px solid var(--gold-dark);
+    }
+    
+    .plan.legendary {
+      border: 2px solid var(--gold-dark);
+      box-shadow: var(--glow), var(--shadow);
+    }
+    
+    .plan.legendary::before {
+      content: "⚡ LEGENDARY";
+      position: absolute;
+      top: 0;
+      right: 0;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-dark));
+      color: black;
+      font-size: 12px;
+      font-weight: 900;
+      padding: 5px 12px;
+      border-bottom-left-radius: 12px;
+    }
+    
+    .title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    
+    .title div:first-child {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+    
+    .meta {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-top: 4px;
+    }
+    
+    .price {
+      font-size: 26px;
+      font-weight: 900;
+      background: linear-gradient(to right, var(--gold-light), var(--gold-dark));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    .daily {
+      font-size: 14px;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    
+    .likes {
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--text-primary);
+      margin-bottom: 20px;
+    }
+    
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 20px;
+      border-radius: 12px;
+      border: none;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      width: 100%;
+      font-size: 16px;
+    }
+    
+    .btn-buy {
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold-light));
+      color: #000;
+      box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+    }
+    
+    .btn-buy:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5);
+    }
+    
+    .btn-owner {
+      background: transparent;
+      border: 2px solid var(--gold-dark);
+      color: var(--gold-light);
+    }
+    
+    .btn-owner:hover {
+      background: rgba(255, 215, 0, 0.1);
+    }
+    
+    /* Sidebar */
+    .sidebar {
+      position: sticky;
+      top: 30px;
+      height: fit-content;
+    }
+    
+    .card {
+      background: linear-gradient(to bottom, var(--bg-card), var(--bg-accent));
+      border-radius: var(--radius);
+      padding: 25px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .store-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    
+    .store-info div:first-child {
+      font-weight: 800;
+      font-size: 18px;
+    }
+    
+    .store-info .telegram {
+      text-align: right;
+      color: var(--gold-light);
+      font-weight: 800;
+    }
+    
+    .small {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    
+    .qr-container {
+      background: rgba(0, 0, 0, 0.2);
+      border-radius: 12px;
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 15px 0;
+    }
+    
+    .qr-container img {
+      max-width: 100%;
+      border-radius: 10px;
+      height: 200px;
+      object-fit: contain;
+    }
+    
+    .upi-id {
+      background: rgba(0, 0, 0, 0.2);
+      border-radius: 12px;
+      padding: 15px;
+      margin: 15px 0;
+    }
+    
+    .upi-id div:first-child {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+    
+    .upi-id div:nth-child(2) {
+      font-weight: 800;
+      font-size: 16px;
+      word-break: break-all;
+      color: var(--gold-light);
+    }
+    
+    .stats {
+      display: flex;
+      gap: 15px;
+      margin: 20px 0;
+    }
+    
+    .stat {
+      flex: 1;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.2);
+      padding: 15px;
+      border-radius: 12px;
+    }
+    
+    .stat h3 {
+      margin: 0;
+      color: var(--gold-light);
+      font-size: 24px;
+    }
+    
+    .action-buttons {
+      display: flex;
+      gap: 12px;
+      margin-top: 15px;
+    }
+    
+    .action-buttons .btn {
+      flex: 1;
+    }
+    
+    /* FAQ Section */
+    .faq {
+      margin-top: 30px;
+    }
+    
+    .faq h3 {
+      color: var(--gold-light);
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+    
+    .faq p {
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+      font-size: 15px;
+    }
+    
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      color: var(--text-muted);
+      font-size: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      margin-top: 40px;
+    }
+    
+    footer strong {
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+    
+    /* Animations */
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    
+    .pulse {
+      animation: pulse 2s infinite;
+    }
+    
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+      }
+      
+      .badge {
+        position: relative;
+        margin-top: 10px;
+        align-self: center;
+      }
+      
+      .title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      
+      .title .price {
+        align-self: flex-end;
+      }
+      
+      .stats {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">VIP</div>
+      <div class="header-content">
+        <h1>Karan VIP Likes Store</h1>
+        <p>Premium Free Fire likes • Safe UPI Payment • Instant Telegram Support</p>
+      </div>
+      <div class="badge">
+        <i class="fas fa-crown"></i> PREMIUM SERVICE
+      </div>
+    </header>
+
+    <div class="main">
+      <section>
+        <div class="plans">
+          <!-- VIP Plans -->
+          <div class="plan vip">
+            <div class="title">
+              <div>
+                <div>VIP — Starter</div>
+                <div class="meta">7 days</div>
+              </div>
+              <div class="price">₹35</div>
+            </div>
+            <div class="daily">Daily 100 Likes</div>
+            <div class="likes">Total: 700 Likes</div>
+            <button class="btn btn-buy" onclick="openTelegram()">
+              <i class="fas fa-shopping-cart"></i> Buy Now
+            </button>
+          </div>
+
+          <div class="plan vip">
+            <div class="title">
+              <div>
+                <div>VIP — Standard</div>
+                <div class="meta">14 days</div>
+              </div>
+              <div class="price">₹60</div>
+            </div>
+            <div class="daily">Daily 100 Likes</div>
+            <div class="likes">Total: 1400 Likes</div>
+            <button class="btn btn-buy" onclick="openTelegram()">
+              <i class="fas fa-shopping-cart"></i> Buy Now
+            </button>
+          </div>
+
+          <div class="plan vip">
+            <div class="title">
+              <div>
+                <div>VIP — Premium</div>
+                <div class="meta">30 days</div>
+              </div>
+              <div class="price">₹120</div>
+            </div>
+            <div class="daily">Daily 100 Likes</div>
+            <div class="likes">Total: 3000 Likes</div>
+            <button class="btn btn-buy" onclick="openTelegram()">
+              <i class="fas fa-shopping-cart"></i> Buy Now
+            </button>
+          </div>
+
+          <!-- Legendary Plans -->
+          <div class="plan legendary">
+            <div class="title">
+              <div>
+                <div>Legendary — 7 Days</div>
+                <div class="meta">Exclusive Boost</div>
+              </div>
+              <div class="price">₹100</div>
+            </div>
+            <div class="daily">Daily 600 Likes</div>
+            <div class="likes">Total: 4200 Likes</div>
+            <button class="btn btn-buy pulse" onclick="openTelegram()">
+              <i class="fas fa-bolt"></i> Buy Now
+            </button>
+          </div>
+
+          <div class="plan legendary">
+            <div class="title">
+              <div>
+                <div>Legendary — 14 Days</div>
+                <div class="meta">Exclusive Boost</div>
+              </div>
+              <div class="price">₹180</div>
+            </div>
+            <div class="daily">Daily 600 Likes</div>
+            <div class="likes">Total: 8400 Likes</div>
+            <button class="btn btn-buy pulse" onclick="openTelegram()">
+              <i class="fas fa-bolt"></i> Buy Now
+            </button>
+          </div>
+
+          <div class="plan legendary">
+            <div class="title">
+              <div>
+                <div>Legendary — 30 Days</div>
+                <div class="meta">Exclusive Boost</div>
+              </div>
+              <div class="price">₹350</div>
+            </div>
+            <div class="daily">Daily 600 Likes</div>
+            <div class="likes">Total: 18,000 Likes</div>
+            <button class="btn btn-buy pulse" onclick="openTelegram()">
+              <i class="fas fa-bolt"></i> Buy Now
+            </button>
+          </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="card faq">
+          <h3><i class="fas fa-question-circle"></i> Likes kab milenge?</h3>
+          <p>Bas apna Free Fire UID & Region dena hai. Payment ke 2–3 min ke andar likes start ho jate hain.</p>
+
+          <h3><i class="fas fa-question-circle"></i> Payment kaise karun?</h3>
+          <p>UPI QR scan karo ya UPI ID copy karo. Payment proof Telegram pe send karna hai.</p>
+
+          <h3><i class="fas fa-question-circle"></i> Proof kya dena hai?</h3>
+          <p>Payment screenshot + UID + Region owner ko Telegram par bhejo.</p>
+
+          <h3><i class="fas fa-question-circle"></i> Refund policy?</h3>
+          <p>Case-by-case basis par owner handle karega. Telegram pe contact karein.</p>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="card">
+          <div class="store-info">
+            <div>
+              <div>Store Info</div>
+              <div class="small">Seller: KARAN</div>
+            </div>
+            <div class="telegram">
+              <div class="small">Telegram</div>
+              <div>@lll_KARAN_lll</div>
+            </div>
+          </div>
+
+          <div class="qr-container">
+            <img src="upi-qr.png" alt="UPI QR Code">
+          </div>
+
+          <div class="upi-id">
+            <div>UPI ID</div>
+            <div>karanbanjara0808@okicici</div>
+            <button class="btn btn-owner" onclick="copyUPI()" style="margin-top: 12px;">
+              <i class="fas fa-copy"></i> Copy UPI ID
+            </button>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <h3>1.2k+</h3>
+              <div class="small">Orders</div>
+            </div>
+            <div class="stat">
+              <h3>4.9★</h3>
+              <div class="small">Rating</div>
+            </div>
+          </div>
+
+          <div class="action-buttons">
+            <button class="btn btn-buy" onclick="openTelegram()">
+              <i class="fas fa-shopping-cart"></i> Buy Now
+            </button>
+            <button class="btn btn-owner" onclick="openTelegram()">
+              <i class="fab fa-telegram"></i> Contact Owner
+            </button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div>© 2025 Karan VIP Likes • <strong>Full</strong>, <strong>Trusted</strong>, and <strong>1.2k+ order's</strong>.</div>
+    </footer>
+  </div>
+
+  <script>
+    const tgUser = 'lll_KARAN_lll';
+    
+    function openTelegram() {
+      const app = `tg://resolve?domain=${tgUser}`;
+      const web = `https://t.me/${tgUser}`;
+      window.location = app;
+      setTimeout(() => { window.open(web, '_blank'); }, 700);
+    }
+
+    function copyUPI() {
+      const upi = 'karanbanjara0808@okicici';
+      navigator.clipboard.writeText(upi).then(() => {
+        alert('UPI ID copied: ' + upi);
+      });
+    }
+  </script>
+</body>
+</html>
